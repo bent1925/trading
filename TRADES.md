@@ -14,12 +14,13 @@ Model estimates and Kalshi implied probabilities are percentages for the YES out
 
 ## Account Balance
 
-**Current cash balance:** $4.33 (as of 2026-12-19 06:00 UTC) &nbsp;·&nbsp; **Since first log:** −$116.63
+**Current cash balance:** $4.33 (as of 2026-12-19 09:00 UTC) &nbsp;·&nbsp; **Since first log:** −$116.63
 
-Cash balance only — does not include the value of open limit orders or unsettled positions. Showing the most recent 100 of 1871 entries.
+Cash balance only — does not include the value of open limit orders or unsettled positions. Showing the most recent 100 of 1872 entries.
 
 | Timestamp (UTC) | Cash Balance |
 |-----------------|-------------:|
+| 2026-12-19 09:00 | $4.33 |
 | 2026-12-19 06:00 | $4.33 |
 | 2026-12-19 03:00 | $4.33 |
 | 2026-12-19 00:00 | $4.33 |
@@ -119,7 +120,6 @@ Cash balance only — does not include the value of open limit orders or unsettl
 | 2026-12-07 06:00 | $4.33 |
 | 2026-12-07 03:00 | $4.33 |
 | 2026-12-07 00:00 | $4.33 |
-| 2026-12-06 21:00 | $4.33 |
 
 ---
 
